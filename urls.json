@@ -9,7 +9,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086184,
-    "last_head": 1798342980,
+    "last_head": 1798430751,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/",
     "size": 271109057
   },
@@ -26,7 +26,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086194,
-    "last_head": 1798342981,
+    "last_head": 1798430752,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 271109057
   },
@@ -39,7 +39,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086199,
-    "last_head": 1798342981,
+    "last_head": 1798430752,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 115305315
   },
@@ -52,7 +52,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086205,
-    "last_head": 1798342981,
+    "last_head": 1798430753,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 139449871
   },
@@ -65,7 +65,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086211,
-    "last_head": 1798342982,
+    "last_head": 1798430753,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 151249045
   },
@@ -78,7 +78,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086218,
-    "last_head": 1798342982,
+    "last_head": 1798430754,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 169597393
   },
@@ -90,7 +90,7 @@
       }
     ],
     "ignored": false,
-    "last_fetch": 1797823474,
+    "last_fetch": 1798430767,
     "last_head": 1798342982,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 203258904
@@ -104,7 +104,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086230,
-    "last_head": 1798342983,
+    "last_head": 1798430767,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 300158324
   },
@@ -117,7 +117,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086241,
-    "last_head": 1798342983,
+    "last_head": 1798430768,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 314700571
   },
@@ -130,7 +130,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086255,
-    "last_head": 1798342983,
+    "last_head": 1798430768,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 355123001
   },
@@ -142,7 +142,7 @@
       }
     ],
     "ignored": false,
-    "last_fetch": 1797823502,
+    "last_fetch": 1798430810,
     "last_head": 1798342984,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 733341743

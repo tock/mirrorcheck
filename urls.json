@@ -9,7 +9,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086184,
-    "last_head": 1798522006,
+    "last_head": 1798604716,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/",
     "size": 271109057
   },
@@ -26,7 +26,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086194,
-    "last_head": 1798522006,
+    "last_head": 1798604716,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 271109057
   },
@@ -39,7 +39,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086199,
-    "last_head": 1798522007,
+    "last_head": 1798604716,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 115305315
   },
@@ -52,7 +52,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086205,
-    "last_head": 1798522007,
+    "last_head": 1798604717,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 139449871
   },
@@ -65,7 +65,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086211,
-    "last_head": 1798522008,
+    "last_head": 1798604717,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 151249045
   },
@@ -78,7 +78,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086218,
-    "last_head": 1798522008,
+    "last_head": 1798604717,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 169597393
   },
@@ -91,7 +91,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798430767,
-    "last_head": 1798522009,
+    "last_head": 1798604718,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 203258904
   },
@@ -104,7 +104,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086230,
-    "last_head": 1798522009,
+    "last_head": 1798604718,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 300158324
   },
@@ -117,7 +117,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086241,
-    "last_head": 1798522010,
+    "last_head": 1798604718,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 314700571
   },
@@ -130,7 +130,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798086255,
-    "last_head": 1798522010,
+    "last_head": 1798604719,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 355123001
   },
@@ -143,7 +143,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798430810,
-    "last_head": 1798522011,
+    "last_head": 1798604719,
     "mirror": "https://alpha.mirror.svc.schuermann.io/files/tock/",
     "size": 733341743
   },
@@ -157,7 +157,7 @@
     ],
     "ignored": false,
     "last_fetch": 1798257602,
-    "last_head": 1798522011,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/",
     "size": 271109057
   },
@@ -166,7 +166,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257604,
-    "last_head": 1798522012,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 115305315
   },
@@ -175,7 +175,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257606,
-    "last_head": 1798522012,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 139449871
   },
@@ -184,7 +184,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257608,
-    "last_head": 1798522012,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 151249045
   },
@@ -193,7 +193,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257610,
-    "last_head": 1798522013,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 169597393
   },
@@ -202,7 +202,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257612,
-    "last_head": 1798522013,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 203258904
   },
@@ -211,7 +211,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257615,
-    "last_head": 1798522013,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 300158324
   },
@@ -220,7 +220,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257618,
-    "last_head": 1798522014,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 314700571
   },
@@ -229,7 +229,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257622,
-    "last_head": 1798522014,
+    "last_head": 1798604719,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 355123001
   },
@@ -238,7 +238,7 @@
     "discovered": [],
     "ignored": false,
     "last_fetch": 1798257628,
-    "last_head": 1798522015,
+    "last_head": 1798604720,
     "mirror": "https://www.cs.virginia.edu/~bjc8c/archive/tock/",
     "size": 733341743
   }
